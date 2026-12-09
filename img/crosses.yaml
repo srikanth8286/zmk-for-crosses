@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: crosses}
 layers:
   Base:
-  - Tab
+  - ESC
   - Q
   - W
   - E
@@ -12,8 +12,8 @@ layers:
   - I
   - O
   - P
-  - BSLH
-  - Shift
+  - BSPC
+  - Tab
   - A
   - S
   - D
@@ -24,8 +24,8 @@ layers:
   - K
   - L
   - ;
-  - ''''
-  - Ctrl
+  - Enter
+  - LSHFT
   - {t: Z, h: Mouse}
   - X
   - C
@@ -35,140 +35,183 @@ layers:
   - M
   - ','
   - .
-  - {t: /, h: Mouse}
-  - ESC
-  - LEFT WIN
+  - FSLH
+  - ''''
+  - Ctrl
   - Alt
-  - {t: Space, h: Lower}
-  - {t: Enter, h: Raise}
-  - {t: BSPC, h: Raise}
+  - Cmd
+  - {t: Space, h: Nav}
   - Space
-  Lower:
+  - {t: BSPC, h: Fn}
+  Nav:
+  - {t: ▽, type: trans}
+  - PgUp
+  - Home
+  - ↑
+  - End
+  - Home
+  - PgUp
+  - '7'
+  - '8'
+  - '9'
+  - '-'
   - ''
+  - {t: ▽, type: trans}
+  - PgDn
+  - ←
+  - ↓
+  - →
+  - End
+  - PgDn
+  - '4'
+  - '5'
+  - '6'
+  - '='
+  - ''
+  - {t: ▽, type: trans}
+  - '['
+  - ']'
+  - '`'
+  - ''
+  - ''
+  - '0'
   - '1'
   - '2'
   - '3'
-  - '4'
-  - ''
-  - ''
+  - .
+  - DEL
+  - {t: ▽, type: trans}
+  - '&mkp LCLK'
+  - '&mkp RCLK'
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Fn:
+  - '&bootloader'
   - F1
   - F2
   - F3
   - F4
-  - ''
-  - ''
-  - '5'
-  - '6'
-  - '7'
-  - '8'
-  - ''
-  - ''
   - F5
   - F6
   - F7
   - F8
-  - ''
-  - ''
-  - '9'
-  - '0'
-  - ''
-  - ''
-  - ''
-  - ''
   - F9
   - F10
   - F11
-  - F12
-  - ''
-  - ''
-  - ''
-  - {type: held}
-  - ''
-  - ''
-  - ''
-  Raise:
   - ''
   - Sft+1
   - Sft+2
   - Sft+3
   - Sft+4
-  - ''
-  - ''
-  - F1
-  - F2
-  - F3
-  - F4
-  - ''
-  - ''
   - Sft+5
   - Sft+6
   - Sft+7
   - Sft+8
-  - ''
-  - ''
-  - F5
-  - F6
-  - F7
-  - F8
-  - ''
-  - ''
   - Sft+9
   - Sft+0
-  - Sft+-
-  - ''
-  - ''
-  - ''
-  - F9
-  - F10
-  - F11
   - F12
-  - ''
-  - ''
-  - ''
-  - ''
-  - {type: held}
-  - ''
-  - Space
-  Mouse:
-  - ''
-  - {t: BT, h: '0'}
-  - {t: BT, h: '1'}
-  - {t: BT, h: '3'}
-  - ''
-  - BT CLR
-  - BT CLR
-  - ''
-  - {t: BT, h: '2'}
-  - {t: BT, h: '1'}
-  - {t: BT, h: '0'}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {type: held}
-  - ''
-  - ''
-  - ''
-  - ''
   - '&studio_unlock'
   - ''
   - ''
+  - Sft+-
   - ''
   - ''
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
   - ''
+  - ''
+  - '&bootloader'
   - '&mkp MCLK'
   - '&mkp LCLK'
   - '&mkp RCLK'
   - '&mkp RCLK'
   - '&mkp LCLK'
-  - '&mkp MCLK'
+  - {t: Space, type: held}
+  Mouse:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Scroll
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&mkp LCLK'
+  - '&mkp RCLK'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Scroll:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
