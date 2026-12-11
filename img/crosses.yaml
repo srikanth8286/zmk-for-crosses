@@ -40,7 +40,7 @@ layers:
   - Ctrl
   - Alt
   - Cmd
-  - {t: Space, h: Nav}
+  - {t: DEL, h: Nav}
   - Space
   - {t: BSPC, h: Fn}
   Nav:
@@ -55,7 +55,7 @@ layers:
   - '8'
   - '9'
   - '-'
-  - ''
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - PgDn
   - ←
@@ -67,13 +67,13 @@ layers:
   - '5'
   - '6'
   - '='
-  - ''
+  - BSLH
   - {t: ▽, type: trans}
   - '['
   - ']'
   - '`'
   - ''
-  - ''
+  - CAPS
   - '0'
   - '1'
   - '2'
@@ -81,13 +81,12 @@ layers:
   - .
   - DEL
   - {t: ▽, type: trans}
-  - '&mkp LCLK'
-  - '&mkp RCLK'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Fn:
-  - '&bootloader'
   - F1
   - F2
   - F3
@@ -99,6 +98,7 @@ layers:
   - F9
   - F10
   - F11
+  - F12
   - ''
   - Sft+1
   - Sft+2
@@ -110,22 +110,22 @@ layers:
   - Sft+8
   - Sft+9
   - Sft+0
-  - F12
-  - '&studio_unlock'
   - ''
-  - ''
+  - '&bootloader'
+  - MUTE
+  - PP
   - Sft+-
-  - ''
-  - ''
+  - VOL DN
+  - VOL UP
   - {t: BT, h: '0'}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
-  - ''
-  - ''
+  - PREV
+  - NEXT
   - '&bootloader'
   - '&mkp MCLK'
-  - '&mkp LCLK'
-  - '&mkp RCLK'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - '&mkp RCLK'
   - '&mkp LCLK'
   - {t: Space, type: held}
@@ -145,8 +145,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&mkp RCLK'
+  - '&mkp LCLK'
   - Scroll
   - Scroll
   - {t: ▽, type: trans}
@@ -157,9 +157,9 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
+  - '&mkp MB4'
   - {t: ▽, type: trans}
-  - '&mkp RCLK'
-  - '&mkp LCLK'
+  - {t: ▽, type: trans}
   - '&mkp LCLK'
   - '&mkp RCLK'
   - {t: ▽, type: trans}
