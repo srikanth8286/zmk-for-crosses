@@ -19,38 +19,39 @@
 &kp ESC         &kp Q    &kp W  &kp E      &kp R       &kp T          &kp Y        &kp U      &kp I      &kp O    &kp P      &kp BSPC
 &kp TAB         &kp A    &kp S  &kp D      &kp F       &kp G          &kp H        &kp J      &kp K      &kp L    &kp SEMI   &kp RET
 &kp LSHFT       &lt 3 Z  &kp X  &kp C      &kp V       &kp B          &kp N        &kp M      &kp COMMA  &kp DOT  &kp FSLH   &kp APOS
-                                &kp LCTRL  &kp LALT    &kp LGUI       &lt 1 SPACE  &kp SPACE  &lt 2 BSPC
+                                &kp LCTRL  &kp LALT    &kp LGUI       &lt 1 DEL    &kp SPACE  &lt 2 BSPC
             >;
         };
 
         nav {
             display-name = "Nav";
             bindings = <
-&trans  &kp PG_UP  &kp HOME   &kp UP     &kp END    &kp HOME     &kp PG_UP  &kp N7  &kp N8  &kp N9  &kp MINUS  &none
-&trans  &kp PG_DN  &kp LEFT   &kp DOWN   &kp RIGHT  &kp END      &kp PG_DN  &kp N4  &kp N5  &kp N6  &kp EQUAL  &none
-&trans  &kp LBKT   &kp RBKT   &kp GRAVE  &none      &none        &kp N0     &kp N1  &kp N2  &kp N3  &kp DOT    &kp DEL
-                              &trans     &mkp LCLK  &mkp RCLK    &trans     &trans  &trans
+&trans  &kp PG_UP  &kp HOME   &kp UP     &kp END    &kp HOME     &kp PG_UP  &kp N7  &kp N8  &kp N9  &kp MINUS  &trans
+&trans  &kp PG_DN  &kp LEFT   &kp DOWN   &kp RIGHT  &kp END      &kp PG_DN  &kp N4  &kp N5  &kp N6  &kp EQUAL  &kp BSLH
+&trans  &kp LBKT   &kp RBKT   &kp GRAVE  &none      &kp CAPS     &kp N0     &kp N1  &kp N2  &kp N3  &kp DOT    &kp DEL
+                              &trans     &trans     &trans       &trans     &trans  &trans
             >;
         };
 
         fn {
             display-name = "Fn";
             bindings = <
-&bootloader     &kp F1      &kp F2      &kp F3         &kp F4      &kp F5        &kp F6        &kp F7        &kp F8        &kp F9      &kp F10     &kp F11
-&none           &kp LS(N1)  &kp LS(N2)  &kp LS(N3)     &kp LS(N4)  &kp LS(N5)    &kp LS(N6)    &kp LS(N7)    &kp LS(N8)    &kp LS(N9)  &kp LS(N0)  &kp F12
-&studio_unlock  &none       &none       &kp LS(MINUS)  &none       &none         &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &none       &none       &bootloader
-                                        &mkp MCLK      &mkp LCLK   &mkp RCLK     &mkp RCLK     &mkp LCLK     &kp SPACE
+&kp F1       &kp F2      &kp F3      &kp F4         &kp F5        &kp F6        &kp F7        &kp F8        &kp F9        &kp F10     &kp F11     &kp F12
+&none        &kp LS(N1)  &kp LS(N2)  &kp LS(N3)     &kp LS(N4)    &kp LS(N5)    &kp LS(N6)    &kp LS(N7)    &kp LS(N8)    &kp LS(N9)  &kp LS(N0)  &none
+&bootloader  &kp C_MUTE  &kp C_PP    &kp LS(MINUS)  &kp C_VOL_DN  &kp C_VOL_UP  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &kp C_PREV  &kp C_NEXT  &bootloader
+                                     &mkp MCLK      &trans        &trans        &mkp RCLK     &mkp LCLK     &kp SPACE
             >;
         };
 
-        // Turned on automatically when the trackball moves (automouse-layer in crosses_right.overlay).
+        // Turned on automatically when the trackball moves (zip_temp_layer in crosses_right.overlay).
+        // A key added here also needs its position in excluded-positions there.
         mouse {
             display-name = "Mouse";
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans    &trans     &trans     &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans      &mo 4      &mo 4      &trans     &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &mkp RCLK  &mkp LCLK  &mkp LCLK  &mkp RCLK  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans     &trans     &trans
+&trans  &trans  &trans  &mkp RCLK  &mkp LCLK  &mo 4     &mo 4      &trans     &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &mkp MB4   &trans     &trans    &mkp LCLK  &mkp RCLK  &trans  &trans  &trans  &trans
+                        &trans     &trans     &trans    &trans     &trans     &trans
             >;
         };
 

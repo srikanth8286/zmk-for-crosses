@@ -5,6 +5,7 @@
  */
  
 #include "crosses.dtsi"
+#include <input/processors.dtsi>
 
 &default_transform {
     col-offset = <6>;
@@ -57,7 +58,6 @@
         reg = <0>;
         spi-max-frequency = <2000000>;
         irq-gpios = <&gpio0 6 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        automouse-layer = <3>;
         scroll-layers = <4>;
     };
 };
@@ -70,7 +70,16 @@
     trackball_listener {
         compatible = "zmk,input-listener";
         device = <&trackball>;
+        input-processors = <&zip_temp_layer 3 1000>;
     };
+};
+
+// Mouse layer: on while the ball moves and for 1000 ms after.
+// Any key not listed here ends it at once. Listed: LSHFT, the left thumbs (so Cmd+click works),
+// and the Mouse layer's own keys D F G H C N M.
+&zip_temp_layer {
+    require-prior-idle-ms = <150>;
+    excluded-positions = <15 16 17 18 24 27 30 31 36 37 38>;
 };
 
 
