@@ -111,7 +111,7 @@ layers:
   - Sft+9
   - Sft+0
   - BT CLR
-  - '&bootloader'
+  - ''
   - MUTE
   - PP
   - Sft+-
@@ -122,7 +122,7 @@ layers:
   - {t: BT, h: '2'}
   - PREV
   - NEXT
-  - '&bootloader'
+  - ''
   - '&mkp MCLK'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
