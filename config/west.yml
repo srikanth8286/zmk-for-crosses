@@ -16,7 +16,7 @@ manifest:
       revision: 1d9c2c68ca76012e1b1e5f6ef02fa5eadc4ca399   # main as of 2024-04-13
     - name: prospector-zmk-module
       remote: srikanth8286
-      revision: 55f1dad8a22b9422b525188f47113f44a7371454   # crosses-flags branch (reviewed)
+      revision: ca42f092d468ccc5dbcd73c3d8bfa79a37aaa79e   # crosses-flags branch (reviewed)
       path: modules/prospector-zmk-module
       
   self:
