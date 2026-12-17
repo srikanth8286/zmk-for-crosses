@@ -13,10 +13,10 @@ manifest:
       import: app/west.yml
     - name: zmk-pmw3610-driver
       remote: DoctorWangWang
-      revision: main
+      revision: 1d9c2c68ca76012e1b1e5f6ef02fa5eadc4ca399   # main as of 2024-04-13
     - name: prospector-zmk-module
       remote: srikanth8286
-      revision: crosses-flags
+      revision: 55f1dad8a22b9422b525188f47113f44a7371454   # crosses-flags branch (reviewed)
       path: modules/prospector-zmk-module
       
   self:
