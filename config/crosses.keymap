@@ -19,8 +19,31 @@
             bindings = <
 &kp ESC         &kp Q    &kp W  &kp E      &kp R       &kp T          &kp Y        &kp U      &kp I      &kp O    &kp P      &kp BSPC
 &kp TAB         &kp A    &kp S  &kp D      &kp F       &kp G          &kp H        &kp J      &kp K      &kp L    &kp SEMI   &kp RET
-&kp LSHFT       &lt 3 Z  &kp X  &kp C      &kp V       &kp B          &kp N        &kp M      &kp COMMA  &kp DOT  &kp FSLH   &kp APOS
-                                &kp LCTRL  &kp LALT    &kp LGUI       &lt 1 DEL    &kp SPACE  &lt 2 BSPC
+&kp LSHFT       &lt 1 Z  &kp X  &kp C      &kp V       &kp B          &kp N        &kp M      &kp COMMA  &kp DOT  &kp FSLH   &kp APOS
+                                &kp LCTRL  &kp LALT    &kp LGUI       &lt 3 DEL    &kp SPACE  &lt 4 BSPC
+            >;
+        };
+
+        // Turned on automatically when the trackball moves (zip_temp_layer in crosses_right.overlay).
+        // A key added here also needs its position in excluded-positions there.
+        mouse {
+            display-name = "Mouse";
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans     &trans     &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &mkp RCLK  &mkp LCLK  &mo 2     &mo 2      &trans     &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &mkp MB4   &trans     &trans    &mkp LCLK  &mkp RCLK  &trans  &trans  &trans  &trans
+                        &trans     &trans     &trans    &trans     &trans     &trans
+            >;
+        };
+
+        // While this layer is the highest active one, the trackball scrolls (scroll-layers in crosses_right.overlay).
+        scroll {
+            display-name = "Scroll";
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans  &trans  &trans
             >;
         };
 
@@ -41,29 +64,6 @@
 &out OUT_TOG &kp LS(N1)  &kp LS(N2)  &kp LS(N3)     &kp LS(N4)    &kp LS(N5)    &kp LS(N6)    &kp LS(N7)    &kp LS(N8)    &kp LS(N9)  &kp LS(N0)  &bt BT_CLR
 &none        &kp C_MUTE  &kp C_PP    &kp LS(MINUS)  &kp C_VOL_DN  &kp C_VOL_UP  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &kp C_PREV  &kp C_NEXT  &none
                                      &mkp MCLK      &trans        &trans        &mkp RCLK     &mkp LCLK     &kp SPACE
-            >;
-        };
-
-        // Turned on automatically when the trackball moves (zip_temp_layer in crosses_right.overlay).
-        // A key added here also needs its position in excluded-positions there.
-        mouse {
-            display-name = "Mouse";
-            bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans     &trans     &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &mkp RCLK  &mkp LCLK  &mo 4     &mo 4      &trans     &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &mkp MB4   &trans     &trans    &mkp LCLK  &mkp RCLK  &trans  &trans  &trans  &trans
-                        &trans     &trans     &trans    &trans     &trans     &trans
-            >;
-        };
-
-        // While this layer is the highest active one, the trackball scrolls (scroll-layers in crosses_right.overlay).
-        scroll {
-            display-name = "Scroll";
-            bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans  &trans  &trans
             >;
         };
 
